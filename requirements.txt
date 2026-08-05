@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+mediapipe==0.10.9
+protobuf==3.20.3
+scikit-learn
+pandas
+numpy
